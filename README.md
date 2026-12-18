@@ -1,90 +1,60 @@
 
-<p align="center">
-  <img
-    width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0EA5E9,100:22D3EE&height=210&section=header&text=Edrees%20Abu%20Hamdieh&fontSize=42&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=Computer%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Application%20Security&descAlignY=56&descSize=16"
-    alt="Edrees Abu Hamdieh header"
-  />
-</p>
+<!-- PROFILE HEADER -->
 
-<p align="center">
-  <a href="https://github.com/edrees078">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=0EA5E9&center=true&vCenter=true&width=750&lines=Building+secure+full-stack+applications;Exploring+application+security;Developing+AI-assisted+software+workflows;Turning+complex+ideas+into+reliable+software"
-      alt="Typing introduction"
-    />
-  </a>
-</p>
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0EA5E9,100:22D3EE&height=210&section=header&text=Edrees%20Abu%20Hamdieh&fontSize=42&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=Computer%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Application%20Security&descAlignY=56&descSize=16" alt="Edrees Abu Hamdieh header" />
+</div>
 
-<p align="center">
-  <a
-    href="mailto:edriis02@icloud.com?subject=GitHub%20Profile%20Inquiry"
-    title="Send me an email"
-  >
-    <summary align="center">
-    <img
-      src="https://img.shields.io/badge/-Contact%20me%20by%20email-0EA5E9?style=for-the-badge&logo=icloud&logoColor=white"
-      alt="Contact me by email"
-    />
-    </summary>
-  </a>
-  &nbsp;
-  <a
-    href="https://www.linkedin.com/in/edrees-abu-hamdieh-84a354243/"
-    title="Connect with me on LinkedIn"
-  >
-    <img
-      src="https://img.shields.io/badge/-Connect%20through%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
-      alt="Connect through LinkedIn"
-    />
-  </a>
-  &nbsp;
-  <a
-    href="https://github.com/edrees078?tab=repositories"
-    title="Explore my GitHub projects"
-  >
-    <img
-      src="https://img.shields.io/badge/-View%20projects-181717?style=for-the-badge&logo=github&logoColor=white"
-      alt="View projects"
-    />
-  </a>
-</p>
+<!-- TYPING INTRODUCTION -->
 
-<!-- VIBE CODING SOUNDTRACK -->
+<div align="center">
+  <a href="https://github.com/edrees078"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=0EA5E9&center=true&vCenter=true&width=750&height=45&lines=Building+secure+full-stack+applications;Exploring+application+security;Developing+AI-assisted+software+workflows;Turning+complex+ideas+into+reliable+software" alt="Typing introduction" /></a>
+</div>
 
-<details>
-  <summary>
-    <img
-      src="https://img.shields.io/badge/-🎧%20Listen%20to%20my%20vibe%20coding%20music-0EA5E9?style=for-the-badge"
-      alt="Listen to my vibe coding music"
-    />
-  </summary>
+<!-- CONTACT BUTTONS -->
 
-  <h3 align="center">🎧 My Vibe Coding Soundtrack</h3>
-
-  <p align="center">
-    <em>Good code. Late nights. Good music.</em>
-  </p>
-
-https://github.com/user-attachments/assets/6bfb4706-8964-4225-8ef4-bc45c98f0a76
-
-  <p align="center">
-    <strong>Swangin' on Westheimer</strong>
-    <br>
-    Original artist: Don Toliver
-    <br>
-    Remix by: sincerely Lue.
-    <br>
-    <em>Press play and enjoy the coding vibes.</em>
-  </p>
-
-</details>
+<div align="center">
+<a href="mailto:edriis02@icloud.com?subject=GitHub%20Profile%20Inquiry" title="Send me an email"><img src="https://img.shields.io/badge/Email%20me-0EA5E9?style=for-the-badge&logo=icloud&logoColor=white" alt="Email me" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/edrees-abu-hamdieh-84a354243/" title="Connect with me on LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+<a href="https://github.com/edrees078?tab=repositories" title="Explore my GitHub projects"><img src="https://img.shields.io/badge/My%20projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="My projects" /></a>
+</div>
 
 <br>
 
+<!-- VIBE CODING SOUNDTRACK -->
+
+<div align="center">
+
+<details>
+<summary><img src="https://img.shields.io/badge/%F0%9F%8E%A7%20Listen%20to%20my%20vibe%20coding%20music-0EA5E9?style=for-the-badge" alt="Listen to my vibe coding music" /></summary>
+
+<h3 align="center">My Vibe Coding Soundtrack</h3>
+
+<p align="center">
+  <em>Good code. Late nights. Good music.</em>
+</p>
+
+https://github.com/user-attachments/assets/6bfb4706-8964-4225-8ef4-bc45c98f0a76
+
+<p align="center">
+  <strong>Swangin' on Westheimer</strong>
+  <br>
+  Original artist: Don Toliver
+  <br>
+  Remix by: sincerely Lue.
+  <br>
+  <em>Press play and enjoy the coding vibes.</em>
+</p>
+
+</details>
+
+</div>
+
+---
+
 <!-- ABOUT ME -->
 
-About Me
+## About Me
 
 🎓 B.Sc. in Computer Engineering from Bartın University, 2026
 
@@ -101,6 +71,8 @@ About Me
 🗣️ Arabic (Native) · English (C1) · Turkish (C1)
 
 <br>
+
+<!-- TECHNICAL SKILLS -->
 
 <h2 align="center">Technical Skills</h2>
 
@@ -124,6 +96,8 @@ About Me
 </table>
 
 <br>
+
+<!-- SELECTED PROJECTS -->
 
 <h2 align="center">Selected Projects</h2>
 
@@ -184,6 +158,8 @@ About Me
 
 <br>
 
+<!-- EXPERIENCE HIGHLIGHTS -->
+
 <h2 align="center">Experience Highlights</h2>
 
 <table width="100%">
@@ -217,6 +193,8 @@ About Me
 
 <br>
 
+<!-- CURRENT FOCUS -->
+
 <h2 align="center">Currently Focused On</h2>
 
 <table align="center">
@@ -239,6 +217,8 @@ About Me
 </table>
 
 <br>
+
+<!-- FOOTER -->
 
 <p align="center">
   <em>Open to software engineering opportunities and collaborative projects.</em>
