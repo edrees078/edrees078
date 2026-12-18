@@ -14,9 +14,9 @@
 <!-- CONTACT BUTTONS -->
 
 <div align="center">
-<a href="mailto:edriis02@icloud.com?subject=GitHub%20Profile%20Inquiry" title="Send me an email"><img src="https://img.shields.io/badge/Email%20me-0EA5E9?style=for-the-badge&logo=icloud&logoColor=white" alt="Email me" /></a>&nbsp;
-<a href="https://www.linkedin.com/in/edrees-abu-hamdieh-84a354243/" title="Connect with me on LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
-<a href="https://github.com/edrees078?tab=repositories" title="Explore my GitHub projects"><img src="https://img.shields.io/badge/My%20projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="My projects" /></a>
+<a href="mailto:edriis02@icloud.com?subject=GitHub%20Profile%20Inquiry"><img height="30" src="https://img.shields.io/badge/Email%20me-0EA5E9?style=flat&logo=icloud&logoColor=white" alt="Email me" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/edrees-abu-hamdieh-84a354243/"><img height="30" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+<a href="https://github.com/edrees078?tab=repositories"><img height="30" src="https://img.shields.io/badge/My%20projects-181717?style=flat&logo=github&logoColor=white" alt="My projects" /></a>
 </div>
 
 <br>
@@ -26,7 +26,7 @@
 <div align="center">
 
 <details>
-<summary><img src="https://img.shields.io/badge/%F0%9F%8E%A7%20Listen%20to%20my%20vibe%20coding%20music-0EA5E9?style=for-the-badge" alt="Listen to my vibe coding music" /></summary>
+<summary><kbd>&nbsp; 🎧 <strong>Listen to my vibe coding music</strong> &nbsp;</kbd></summary>
 
 <h3 align="center">My Vibe Coding Soundtrack</h3>
 
