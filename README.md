@@ -1,3 +1,4 @@
+
 <p align="center">
   <img
     width="100%"
@@ -20,10 +21,12 @@
     href="mailto:edriis02@icloud.com?subject=GitHub%20Profile%20Inquiry"
     title="Send me an email"
   >
+    <summary align="center">
     <img
       src="https://img.shields.io/badge/-Contact%20me%20by%20email-0EA5E9?style=for-the-badge&logo=icloud&logoColor=white"
       alt="Contact me by email"
     />
+    </summary>
   </a>
   &nbsp;
   <a
@@ -46,6 +49,40 @@
     />
   </a>
 </p>
+
+<!-- VIBE CODING SOUNDTRACK -->
+
+<details>
+  <summary>
+    <img
+      src="https://img.shields.io/badge/-🎧%20Listen%20to%20my%20vibe%20coding%20music-0EA5E9?style=for-the-badge"
+      alt="Listen to my vibe coding music"
+    />
+  </summary>
+
+  <h3 align="center">🎧 My Vibe Coding Soundtrack</h3>
+
+  <p align="center">
+    <em>Good code. Late nights. Good music.</em>
+  </p>
+
+https://github.com/user-attachments/assets/6bfb4706-8964-4225-8ef4-bc45c98f0a76
+
+  <p align="center">
+    <strong>Swangin' on Westheimer</strong>
+    <br>
+    Original artist: Don Toliver
+    <br>
+    Remix by: sincerely Lue.
+    <br>
+    <em>Press play and enjoy the coding vibes.</em>
+  </p>
+
+</details>
+
+<br>
+
+<!-- ABOUT ME -->
 
 About Me
 
