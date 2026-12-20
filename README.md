@@ -26,7 +26,7 @@
 <div align="center">
 
 <details>
-<summary><kbd>&nbsp; 🎧 <strong>Listen to my Software Engineering music</strong> &nbsp;</kbd></summary>
+<summary><kbd>&nbsp; 🎧 <strong>Listen to my Vibe Engineering music</strong> &nbsp;</kbd></summary>
 
 <h3 align="center">My Vibe Coding Soundtrack</h3>
 
